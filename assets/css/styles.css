@@ -1476,6 +1476,7 @@ body.is-locked .totop.weld{ opacity:0; pointer-events:none }
 }
 
 @media (max-width:560px){
+  .hero__icons{ max-width:200px; margin-inline:auto } /* 4 + 4, not 7 + 1 */
   /* the icon row, a little tighter */
   .slider__tabs{ gap:6px }
   .ptab.weld{ padding:6px 2px }

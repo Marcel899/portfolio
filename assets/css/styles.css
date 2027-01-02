@@ -1071,6 +1071,10 @@ ul,ol,dl,dd{ margin:0; padding:0; list-style:none }
   transition:background .3s var(--ease);
 }
 .comm__row:last-child{ border-bottom:0 }
+.comm__prev{
+  margin-top:clamp(26px,3.2vw,40px); padding:clamp(20px,2.4vw,28px) 0 8px;
+  border-top:1px solid var(--line); font-size:clamp(20px,2.6vw,26px); letter-spacing:-.03em;
+}
 .comm__row:hover{ background:rgba(255,255,255,.022) }
 .comm__row > img{
   width:48px; height:48px; border-radius:12px; border:1px solid var(--line);
@@ -1476,7 +1480,6 @@ body.is-locked .totop.weld{ opacity:0; pointer-events:none }
 }
 
 @media (max-width:560px){
-  .hero__icons{ max-width:200px; margin-inline:auto } /* 4 + 4, not 7 + 1 */
   /* the icon row, a little tighter */
   .slider__tabs{ gap:6px }
   .ptab.weld{ padding:6px 2px }
